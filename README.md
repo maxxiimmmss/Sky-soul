@@ -24,7 +24,7 @@
 
 ## Технологии
 
-- Godot Engine 4.3
+- Godot Engine 4.7.2
 - GDScript
 - PNG-графика и аудио в OGG/WAV
 
