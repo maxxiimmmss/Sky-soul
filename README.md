@@ -6,7 +6,7 @@
 
 | Главное меню | Полёт среди колонн | Снежный уровень | Бесконечный режим |
 | --- | --- | --- | --- |
-| ![Главное меню](screenshots/menu.jpg) | ![Игровой процесс — ясная погода](screenshots/gameplay-clear.jpg) | ![Снежный уровень](screenshots/gameplay-snow.jpg) | ![Бесконечный режим — космос](screenshots/gameplay-space.jpg) |
+| ![Главное меню](screenshots/menu.jpg) | ![Игровой процесс — ясная погода](screenshots/gameplay-clear.jpg) | ![Снежный уровень](screenshots/gameplay-snow.jpg) | ![БОСС-ФАЙТ — космос](screenshots/gameplay-space.jpg) |
 
 ## Особенности
 
